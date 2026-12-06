@@ -6,8 +6,8 @@
 <title>HipnoQuantec® | Acompanhamento individualizado para ansiedade</title>
 <meta property="og:title" content="HipnoQuantec® | Acompanhamento individualizado para ansiedade">
 <meta property="og:description" content="Hipnose Clínica, Par Biomagnético e Quantec® Pro em um plano construído a partir da sua avaliação. Presencial em Praia Grande (SP) e online.">
-<meta property="og:image" content="https://www.hipnoquantec.com.br/og-hipnoquantec-2.jpg">
-<meta property="og:image:secure_url" content="https://www.hipnoquantec.com.br/og-hipnoquantec-2.jpg">
+<meta property="og:image" content="https://www.hipnoquantec.com.br/og-hipnoquantec-3.jpg">
+<meta property="og:image:secure_url" content="https://www.hipnoquantec.com.br/og-hipnoquantec-3.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -19,10 +19,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="HipnoQuantec® | Acompanhamento individualizado para ansiedade">
 <meta name="twitter:description" content="Hipnose Clínica, Par Biomagnético e Quantec® Pro em um plano construído a partir da sua avaliação.">
-<meta name="twitter:image" content="https://www.hipnoquantec.com.br/og-hipnoquantec-2.jpg">
+<meta name="twitter:image" content="https://www.hipnoquantec.com.br/og-hipnoquantec-3.jpg">
 <meta name="theme-color" content="#0B1D41">
 <link rel="canonical" href="https://www.hipnoquantec.com.br/">
-<link rel="image_src" href="https://www.hipnoquantec.com.br/og-hipnoquantec-2.jpg">
+<link rel="image_src" href="https://www.hipnoquantec.com.br/og-hipnoquantec-3.jpg">
 <meta name="description" content="Método que integra Hipnose Clínica, Par Biomagnético e Quantec® Pro em um acompanhamento planejado a partir de uma avaliação individual. Presencial em Praia Grande (SP) e online.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -235,9 +235,13 @@ h1,h2,.lead,.closing{margin-left:auto;margin-right:auto}
 .tracked p{font-size:.95rem;color:var(--slate);margin:0}
 
 /* ============ local ============ */
-.place-card{display:grid;grid-template-columns:1.35fr 1fr;margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--shadow-sm);text-align:center}
+.place-gallery{display:grid;grid-template-columns:1.65fr 1fr;grid-template-rows:1fr 1fr;gap:14px;margin-top:12px}
+.place-gallery figure{margin:0;overflow:hidden;border-radius:var(--r-lg);box-shadow:var(--shadow-sm);background:var(--line)}
+.place-gallery .pg-main{grid-row:1 / 3}
+.place-gallery img{display:block;width:100%;height:100%;object-fit:cover;transition:transform 900ms var(--ease)}
+.place-gallery figure:not(.pg-main) img{aspect-ratio:16/9}
+.place-card{display:grid;grid-template-columns:1fr;max-width:640px;margin:18px auto 0;background:#fff;border:1px solid var(--line);border-radius:var(--r-xl);overflow:hidden;box-shadow:var(--shadow-sm);text-align:center}
 .section.tint .place-card{background:var(--paper)}
-.place-photo{display:block;width:100%;height:100%;min-height:300px;object-fit:cover;transition:transform 900ms var(--ease)}
 .place-info{display:flex;flex-direction:column;justify-content:center;align-items:center;padding:clamp(28px,3vw,44px)}
 .place-info h3{font-size:clamp(1.3rem,1.2rem + .4vw,1.6rem);font-weight:500;margin-bottom:14px}
 .place-info .place-addr{font-weight:500;color:var(--ink);margin-bottom:20px;line-height:1.6}
@@ -339,7 +343,7 @@ h1,h2,.lead,.closing{margin-left:auto;margin-right:auto}
   .vcard:hover .vplay{background:#fff;transform:scale(1.08)}
   .vcard:hover:before{transform:scale(1.08)}
   .vcard:hover .vbar{transform:scaleX(1.8)}
-  .place-card:hover .place-photo{transform:scale(1.03)}
+  .place-gallery figure:hover img{transform:scale(1.04)}
   .place-map:hover{background:var(--sage-soft);border-color:var(--green);transform:translateY(-2px)}
   .faq summary:hover:after{background-color:var(--mint-soft)}
   .foot-cta:hover{background-size:40% 2px}
@@ -417,8 +421,9 @@ h1,h2,.lead,.closing{margin-left:auto;margin-right:auto}
   .pains{grid-template-columns:1fr;gap:12px}
   .pain{padding:26px 22px}
   .steps{grid-template-columns:1fr}
-  .place-card{grid-template-columns:1fr}
-  .place-photo{height:auto;aspect-ratio:16/10;min-height:0}
+  .place-gallery{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:10px}
+  .place-gallery .pg-main{grid-row:auto;grid-column:1 / -1}
+  .place-gallery .pg-main img{aspect-ratio:16/10}
   .pros{grid-template-columns:1fr;gap:56px}
   .split .btn,.video-foot .btn,.final-cta .btn,.anamnese .btn{width:100%}
   .faq summary{padding:18px 52px}
@@ -604,7 +609,7 @@ h2 + .lead,h1 + .lead{margin-top:24px}
     </div>
     <figure class="hero-photo" data-load style="--i:1">
       <svg class="rings" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="62" pathLength="1000"/><circle cx="100" cy="100" r="80" pathLength="1000"/><circle cx="100" cy="100" r="97" pathLength="1000"/></svg>
-      <img src="img/david-e-silvana-hero.jpg" alt="David Severo e Silvana Nery, profissionais do HipnoQuantec®, lado a lado no consultório" width="819" height="1023" fetchpriority="high">
+      <img src="img/david-e-silvana-hero-2.jpg" alt="David Severo e Silvana Nery, profissionais do HipnoQuantec®, sorrindo no consultório" width="920" height="1150" fetchpriority="high">
     </figure>
   </div>
 </section>
@@ -753,8 +758,12 @@ h2 + .lead,h1 + .lead{margin-top:24px}
 <section class="section tint" id="local">
   <div class="wrap">
     <span class="label">Local de atendimento</span>
+    <div class="place-gallery">
+      <figure class="pg-main"><img src="img/consultorio-sala-atendimento.jpg" alt="Sala de atendimento do HipnoQuantec® com duas poltronas, tapete redondo e maca" width="1376" height="768" loading="lazy"></figure>
+      <figure><img src="img/consultorio-sala-porta.jpg" alt="Vista da entrada da sala de atendimento" width="1376" height="768" loading="lazy"></figure>
+      <figure><img src="img/consultorio-escritorio.jpg" alt="Sala com mesa de trabalho, computadores e certificados" width="1376" height="768" loading="lazy"></figure>
+    </div>
     <div class="place-card">
-      <img class="place-photo" src="img/consultorio-praia-grande.jpg" alt="Consultório do HipnoQuantec® em Praia Grande, com poltrona de atendimento, mesa e plantas" width="1400" height="788" loading="lazy">
       <div class="place-info">
         <h3>Presencial e online</h3>
         <p class="place-addr">R. Mário Tamashiro, 62 – Canto do Forte<br>Praia Grande – SP, 11700-180</p>
@@ -781,33 +790,33 @@ h2 + .lead,h1 + .lead{margin-top:24px}
         <figcaption>Paciente do método HipnoQuantec®</figcaption>
       </figure>
       <figure class="vitem">
-        <button class="vcard" type="button" data-id="ttDK1zzZoh8" aria-label="Assistir ao depoimento: Vida profissional">
-          <span class="vthumb"><img src="img/depoimento-ttdk1zzzoh8.jpg" alt="Paciente do depoimento sobre vida profissional" width="250" height="350"><span class="vplay" aria-hidden="true"></span></span>
-          <span class="vtext"><strong class="vname">Depoimento</strong><span class="vbar" aria-hidden="true"></span></span>
+        <button class="vcard" type="button" data-id="ttDK1zzZoh8" aria-label="Assistir ao depoimento de Rodrigo Antão">
+          <span class="vthumb"><img src="img/depoimento-ttdk1zzzoh8.jpg" alt="Rodrigo Antão" width="250" height="350"><span class="vplay" aria-hidden="true"></span></span>
+          <span class="vtext"><small>Depoimento de</small><strong class="vname">Rodrigo Antão</strong><span class="vbar" aria-hidden="true"></span></span>
           <span class="vbrand" aria-hidden="true">HipnoQuantec®</span>
         </button>
         <figcaption>Paciente do método HipnoQuantec®</figcaption>
       </figure>
       <figure class="vitem">
-        <button class="vcard" type="button" data-id="1beNi1D9aaM" aria-label="Assistir ao depoimento: Vida profissional e negócios">
-          <span class="vthumb"><img src="img/depoimento-1beni1d9aam.jpg" alt="Paciente do depoimento sobre vida profissional e negócios" width="250" height="350"><span class="vplay" aria-hidden="true"></span></span>
-          <span class="vtext"><strong class="vname">Depoimento</strong><span class="vbar" aria-hidden="true"></span></span>
+        <button class="vcard" type="button" data-id="1beNi1D9aaM" aria-label="Assistir ao depoimento de Guilherme Porta">
+          <span class="vthumb"><img src="img/depoimento-1beni1d9aam.jpg" alt="Guilherme Porta" width="250" height="350"><span class="vplay" aria-hidden="true"></span></span>
+          <span class="vtext"><small>Depoimento de</small><strong class="vname">Guilherme Porta</strong><span class="vbar" aria-hidden="true"></span></span>
           <span class="vbrand" aria-hidden="true">HipnoQuantec®</span>
         </button>
         <figcaption>Paciente do método HipnoQuantec®</figcaption>
       </figure>
       <figure class="vitem">
-        <button class="vcard" type="button" data-id="L8HbxhHqaoo" aria-label="Assistir ao depoimento: Recuperação após um acidente">
-          <span class="vthumb"><img src="img/depoimento-l8hbxhhqaoo.jpg" alt="Paciente do depoimento sobre recuperação após um acidente" width="250" height="350"><span class="vplay" aria-hidden="true"></span></span>
-          <span class="vtext"><strong class="vname">Depoimento</strong><span class="vbar" aria-hidden="true"></span></span>
+        <button class="vcard" type="button" data-id="L8HbxhHqaoo" aria-label="Assistir ao depoimento de Luiz Ricardo">
+          <span class="vthumb"><img src="img/depoimento-l8hbxhhqaoo.jpg" alt="Luiz Ricardo" width="250" height="350"><span class="vplay" aria-hidden="true"></span></span>
+          <span class="vtext"><small>Depoimento de</small><strong class="vname">Luiz Ricardo</strong><span class="vbar" aria-hidden="true"></span></span>
           <span class="vbrand" aria-hidden="true">HipnoQuantec®</span>
         </button>
         <figcaption>Paciente do método HipnoQuantec®</figcaption>
       </figure>
       <figure class="vitem">
-        <button class="vcard" type="button" data-id="0e1jtCJXtEE" aria-label="Assistir ao depoimento: Uma questão de saúde">
-          <span class="vthumb"><img src="img/depoimento-0e1jtcjxtee.jpg" alt="Paciente do depoimento sobre uma questão de saúde" width="250" height="350"><span class="vplay" aria-hidden="true"></span></span>
-          <span class="vtext"><strong class="vname">Depoimento</strong><span class="vbar" aria-hidden="true"></span></span>
+        <button class="vcard" type="button" data-id="0e1jtCJXtEE" aria-label="Assistir ao depoimento de Luiz Facchini">
+          <span class="vthumb"><img src="img/depoimento-0e1jtcjxtee.jpg" alt="Luiz Facchini" width="250" height="350"><span class="vplay" aria-hidden="true"></span></span>
+          <span class="vtext"><small>Depoimento de</small><strong class="vname">Luiz Facchini</strong><span class="vbar" aria-hidden="true"></span></span>
           <span class="vbrand" aria-hidden="true">HipnoQuantec®</span>
         </button>
         <figcaption>Paciente do método HipnoQuantec®</figcaption>
@@ -832,6 +841,22 @@ h2 + .lead,h1 + .lead{margin-top:24px}
         <button class="vcard" type="button" data-id="9USiscanZcI" aria-label="Assistir ao depoimento de Rogerio Nicolette">
           <span class="vthumb"><img src="img/depoimento-9usiscanzci.jpg" alt="Rogerio Nicolette" width="250" height="350" loading="lazy"><span class="vplay" aria-hidden="true"></span></span>
           <span class="vtext"><small>Depoimento de</small><strong class="vname">Rogerio Nicolette</strong><span class="vbar" aria-hidden="true"></span></span>
+          <span class="vbrand" aria-hidden="true">HipnoQuantec®</span>
+        </button>
+        <figcaption>Paciente do método HipnoQuantec®</figcaption>
+      </figure>
+      <figure class="vitem">
+        <button class="vcard" type="button" data-id="D3_UGMAWpXY" aria-label="Assistir ao depoimento de Maiza Thirso">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/D3_UGMAWpXY/hq720.jpg" onload="if(this.naturalWidth===120&amp;&amp;!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/D3_UGMAWpXY/mqdefault.jpg'}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/D3_UGMAWpXY/mqdefault.jpg'" alt="Maiza Thirso" width="250" height="350" loading="lazy"><span class="vplay" aria-hidden="true"></span></span>
+          <span class="vtext"><small>Depoimento de</small><strong class="vname">Maiza Thirso</strong><span class="vbar" aria-hidden="true"></span></span>
+          <span class="vbrand" aria-hidden="true">HipnoQuantec®</span>
+        </button>
+        <figcaption>Paciente do método HipnoQuantec®</figcaption>
+      </figure>
+      <figure class="vitem">
+        <button class="vcard" type="button" data-id="cqXC6wrEX_Q" aria-label="Assistir ao depoimento de Magno">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/cqXC6wrEX_Q/hq720.jpg" onload="if(this.naturalWidth===120&amp;&amp;!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/cqXC6wrEX_Q/mqdefault.jpg'}" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/cqXC6wrEX_Q/mqdefault.jpg'" alt="Magno" width="250" height="350" loading="lazy"><span class="vplay" aria-hidden="true"></span></span>
+          <span class="vtext"><small>Depoimento de</small><strong class="vname">Magno</strong><span class="vbar" aria-hidden="true"></span></span>
           <span class="vbrand" aria-hidden="true">HipnoQuantec®</span>
         </button>
         <figcaption>Paciente do método HipnoQuantec®</figcaption>
@@ -989,7 +1014,7 @@ if('IntersectionObserver' in window){
     '.section > .wrap > .label, .section > .wrap > h2, .section > .wrap > .lead, .section > .wrap > .closing',
     '.q-text > *, .split > div:not(.panel) > *, .pros-head > *',
     '.cred-grid > div','.pains > .pain','.pillars > .card','.steps > li','.panel','.tracked > div',
-    '.vgrid > .vitem','.pros > .pro','.faq > details','.place-card','.local-note','.video-foot','.anamnese','.final-cta'
+    '.vgrid > .vitem','.pros > .pro','.faq > details','.place-gallery > figure','.place-card','.local-note','.video-foot','.anamnese','.final-cta'
   ];
   const seen=new Set();
   groups.forEach(sel=>{
